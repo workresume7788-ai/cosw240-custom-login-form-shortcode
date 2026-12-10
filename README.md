@@ -33,13 +33,13 @@ A lightweight WordPress plugin that replaces the default login screen with a sty
 - **Core Authentication & Redirect Functions:** Processes user credentials securely using `wp_signon()`and returns users to their previous page.
 - **Asset & Icon Handling:** Loads FontAwesome icons using the WordPress `get_template_directory_uri()` function.
 
-## Planned File Structure
+## File Structure
 
 ```
-cosw240-your-project-name/
+cosw240-custom-login-form-shortcode/
 ├── README.md
 ├── cosw240-custom-login-form-shortcode.php
-└── ...
+└── .gitignore
 ```
 
 ## Project Milestones
@@ -60,3 +60,17 @@ How to load the plugin's CSS, JavaScript, and FontAwesome icons using `wp_enqueu
 ## Resources
 
 [WordPress Plugin Handbook: Shortcodes](https://developer.wordpress.org/plugins/shortcodes/)
+##
+## Current Status
+The hook-based pluggin is now complete and ready to install and activate.
+## Installation
+1. Upload the project ZIP through Plugins > Add New > Upload Plugin.
+2. Install and activate the plugin.
+## Testing
+- WordPress version: 7.2
+- Plugin activates without errors.
+* Simply search shortcode in the editor block inserter, choose it and then add the shortcode, `[signin]` to a template, page or post.
+## Next Milestone
+* Inline Error Handling & Asset Enqueuing (Planned)  
+Show wrong-password alerts directly inside the login card instead of `wp_die()`, and move CSS and JavaScript into separate files loaded with `wp_enqueue_scripts`.
+
