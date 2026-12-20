@@ -41,6 +41,13 @@ cosw240-custom-login-form-shortcode/
 ├── cosw240-custom-login-form-shortcode.php
 └── .gitignore
 ```
+## Alpha Status
+
+### What Works
+- **Plugin Activation & Shortcode Registration:** Installs cleanly in WordPress and registers the `[signin]` shortcode for use in posts, pages, and template blocks.
+- **Front-End Login UI:** Renders the styled login card with floating labels and a working JavaScript show/hide password visibility toggle.
+- **Logged-In State Detection:** Checks `is_user_logged_in()` and swaps the login form for a welcome message when a user is already authenticated.
+- **Core Authentication:** Intercepts form submissions on `init` and authenticates credentials natively via `wp_signon()`.
 
 ## Project Milestones
 
@@ -62,7 +69,7 @@ How to load the plugin's CSS, JavaScript, and FontAwesome icons using `wp_enqueu
 [WordPress Plugin Handbook: Shortcodes](https://developer.wordpress.org/plugins/shortcodes/)
 ##
 ## Current Status
-The hook-based pluggin is now complete and ready to install and activate.
+The hook-based plugin is now in Alpha—core authentication and UI work, and it is ready to install and test.
 ## Installation
 1. Upload the project ZIP through Plugins > Add New > Upload Plugin.
 2. Install and activate the plugin.
