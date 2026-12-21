@@ -45,10 +45,9 @@ function Sign_in_Form()
 		height: 60vh;
 		opacity: 1;	
 		overflow: auto;	
-		text-align:center;	
 		z-index:1;
 		border: none;
-		outline:none;
+		outline: none;			
 	}
 	.outer a{
 		position: relative;
@@ -67,7 +66,7 @@ function Sign_in_Form()
 	}
 	.inner{
 		display: flex;
-		flex-direction: column;        
+		flex-direction: column;  		
 		background-color: rgba(255,255,255,0.5);
 		width: 30vw;
 		padding: 5vh 5vw;
@@ -75,63 +74,66 @@ function Sign_in_Form()
 		border-radius: 10px;
 		box-shadow: 0 10px 50px rgba(195, 192, 192, 0.845);
 		backdrop-filter: blur(5px);
-		gap: 10px;					
+		gap: 10px;	
 	}
 	.inner h1{
 		font-family: "playfair", sans-serif;
 		font-size: 1.5rem;
 		display: flex;
 		flex-direction: column; 
-		align-items: center;  				
+		align-items:center; 				
 		gap: 10px;
 		margin: 0 50px 10px 50px;
 	}	
 	.inner h1 i{
 		color: blueviolet;
 	}	
-	.input{
+	.inner .input{
 		font-family: "inter",sans-serif;
 		position: relative;
 		padding-left: 0px;    
 		border: 1px solid #a6a4a4;    
 		border-radius: 5px;     
 	}	
-	.input input{
+	.inner	.input input{
 		font: inherit;
 		width: 90%;    
-		padding: 25px 10px 10px 0px;
+		padding: 25px 10px 10px 5px;
 		outline: none;
 		border: none;
 		background-color: transparent;
 	}
-	.input label{
+	.inner .input label{
 		position: absolute;
 		top: 20px;
 		left: 10px;  
 		transition: top 0.5s ease;    
 		color: #666;            
 	}	
-	.input input:focus~label, input:valid+label{
+	.inner	.input input:focus~label, .inner .input input:valid+label{
 		top: 5px;
 		font-size: 10px;
 	}	
-	.input i{
+	.inner	.input i{
 		position: absolute;
 		top: 15px;
 		right: 10px;
 		color: #666;
 		cursor: pointer;
 	}	
-	.inner button{
+	.inner div{
+		width: 100%;
+	}	
+	.inner div button{
 		font-family: inter;
 		display: flex;
 		justify-content: center;
-		gap: 2px;
 		width: 100%;
+		padding: 10px;
+		gap: 2px;
 		background-color: blueviolet;
 		color: white;
 		border-radius: 5px;
-		padding:10px;  
 		margin-top: 0;    
 		cursor: pointer;
 	}	
